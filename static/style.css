@@ -1,0 +1,128 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #4CAF50;
+}
+
+.chat-history {
+    height: 400px;
+    overflow-y: auto;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.1);
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.message {
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    max-width: 75%;
+    word-wrap: break-word;
+    line-height: 1.6;
+}
+
+.user {
+    background-color: #d4f8d4;
+    align-self: flex-end;
+    margin-left: auto;
+}
+
+.bot {
+    background-color: #e6e6e6;
+    align-self: flex-start;
+    margin-right: auto;
+}
+
+.typing-indicator {
+    font-style: italic;
+    color: gray;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+textarea {
+    width: 100%;
+    height: 50px;
+    resize: none;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', monospace;
+    font-size: 16px;
+}
+
+.buttons {
+    text-align: right;
+    margin-top: 5px;
+}
+
+button {
+    padding: 8px 15px;
+    margin-left: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:first-child {
+    background-color: #4CAF50;
+    color: white;
+}
+
+button:last-child {
+    background-color: #f44336;
+    color: white;
+}
+
+/* Code block styling from Highlight.js theme */
+pre {
+    background-color: #2d2d2d;
+    color: #f8f8f2;
+    padding: 10px;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+code {
+    font-family: monospace;
+    white-space: pre-wrap;
+}
+.chat-list-item {
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 8px;
+  background: #343541;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-list-item:hover {
+  background: #444654;
+}
+
+.chat-list-item button {
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0;
+  margin-left: 10px;
+}
